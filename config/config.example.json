@@ -1,0 +1,31 @@
+{
+  "swimmer": {
+    "first_name": "Cooper",
+    "last_name": "Shaddock",
+    "age": 13,
+    "lsc": "AR",
+    "club": "Your Swim Club"
+  },
+  "display": {
+    "rows": 32,
+    "cols": 128,
+    "chain_length": 1,
+    "parallel": 1,
+    "hardware_mapping": "regular",
+    "gpio_slowdown": 4,
+    "event_display_seconds": 5,
+    "header_display_seconds": 3
+  },
+  "colors": {
+    "white": [255, 255, 255],
+    "blue": [0, 100, 255],
+    "green": [0, 255, 0],
+    "yellow": [255, 255, 0],
+    "red": [255, 50, 50]
+  },
+  "data_file": "data/swim_times.json",
+  "scraper": {
+    "enabled": false,
+    "usa_swimming_url": "https://www.usaswimming.org/times/popular-resources/times-search"
+  }
+}

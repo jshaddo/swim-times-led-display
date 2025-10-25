@@ -1,0 +1,16 @@
+[Unit]
+Description=Swim Times LED Display
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/path/to/swim-times-led-display
+ExecStart=/usr/bin/python3 /path/to/swim-times-led-display/src/swim_display.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/path/to/swim-times-led-display/logs/display.log
+StandardError=append:/path/to/swim-times-led-display/logs/display.log
+
+[Install]
+WantedBy=multi-user.target

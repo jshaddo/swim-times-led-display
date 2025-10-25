@@ -1,0 +1,42 @@
+{
+  "swimmer_name": "Cooper Shaddock",
+  "age": 13,
+  "lsc": "Arkansas LSC",
+  "club": "Sample Swim Club",
+  "last_updated": "2024-10-25T12:00:00",
+  "times": [
+    {
+      "event": "50 Free",
+      "time": 26.54,
+      "date": "2024-10-15",
+      "meet": "Fall Championship",
+      "next_standard": {
+        "level": "BB",
+        "time": 25.99,
+        "improvement_needed": 0.55
+      }
+    },
+    {
+      "event": "100 Free",
+      "time": 58.32,
+      "date": "2024-10-15",
+      "meet": "Fall Championship",
+      "next_standard": {
+        "level": "BB",
+        "time": 56.49,
+        "improvement_needed": 1.83
+      }
+    },
+    {
+      "event": "50 Fly",
+      "time": 29.87,
+      "date": "2024-10-08",
+      "meet": "Invitational",
+      "next_standard": {
+        "level": "BB",
+        "time": 28.79,
+        "improvement_needed": 1.08
+      }
+    }
+  ]
+}
