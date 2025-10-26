@@ -19,11 +19,13 @@ PROJECT_DIR = os.path.dirname(SCRIPT_DIR)
 DATA_FILE = os.path.join(PROJECT_DIR, "data", "swim_times.json")
 
 # Motivational Time Standards for 13-year-old boys (SCY)
-STANDARDS = {
+STANDARDS_SCY = {
     '50 Free': {'BB': 25.99, 'A': 24.79, 'AA': 23.49, 'AAA': 22.49, 'AAAA': 21.79},
     '100 Free': {'BB': 56.49, 'A': 53.79, 'AA': 50.99, 'AAA': 48.79, 'AAAA': 47.29},
     '200 Free': {'BB': 123.49, 'A': 117.49, 'AA': 111.29, 'AAA': 106.49, 'AAAA': 103.29},
     '500 Free': {'BB': 332.99, 'A': 316.99, 'AA': 300.49, 'AAA': 287.99, 'AAAA': 279.29},
+    '1000 Free': {'BB': 698.99, 'A': 665.99, 'AA': 631.99, 'AAA': 605.99, 'AAAA': 587.99},
+    '1650 Free': {'BB': 1169.99, 'A': 1114.99, 'AA': 1058.99, 'AAA': 1014.99, 'AAAA': 984.99},
     '50 Back': {'BB': 29.59, 'A': 28.19, 'AA': 26.69, 'AAA': 25.59, 'AAAA': 24.79},
     '100 Back': {'BB': 63.49, 'A': 60.49, 'AA': 57.29, 'AAA': 54.89, 'AAAA': 53.19},
     '200 Back': {'BB': 137.99, 'A': 131.49, 'AA': 124.49, 'AAA': 119.29, 'AAAA': 115.49},
@@ -37,6 +39,58 @@ STANDARDS = {
     '200 IM': {'BB': 142.99, 'A': 136.29, 'AA': 129.29, 'AAA': 123.99, 'AAAA': 120.19},
     '400 IM': {'BB': 308.99, 'A': 294.49, 'AA': 279.49, 'AAA': 267.99, 'AAAA': 259.49}
 }
+
+# Motivational Time Standards for 13-year-old boys (LCM)
+STANDARDS_LCM = {
+    '50 Free': {'BB': 29.19, 'A': 27.79, 'AA': 26.29, 'AAA': 25.19, 'AAAA': 24.39},
+    '100 Free': {'BB': 63.49, 'A': 60.39, 'AA': 57.19, 'AAA': 54.69, 'AAAA': 52.99},
+    '200 Free': {'BB': 138.99, 'A': 132.19, 'AA': 125.19, 'AAA': 119.89, 'AAAA': 116.19},
+    '400 Free': {'BB': 299.99, 'A': 285.49, 'AA': 270.49, 'AAA': 259.09, 'AAAA': 251.09},
+    '800 Free': {'BB': 619.99, 'A': 589.99, 'AA': 558.99, 'AAA': 535.49, 'AAAA': 519.49},
+    '1500 Free': {'BB': 1179.99, 'A': 1122.99, 'AA': 1063.99, 'AAA': 1019.99, 'AAAA': 989.99},
+    '50 Back': {'BB': 33.29, 'A': 31.69, 'AA': 29.99, 'AAA': 28.79, 'AAAA': 27.89},
+    '100 Back': {'BB': 71.49, 'A': 68.09, 'AA': 64.49, 'AAA': 61.79, 'AAAA': 59.89},
+    '200 Back': {'BB': 155.99, 'A': 148.49, 'AA': 140.49, 'AAA': 134.69, 'AAAA': 130.49},
+    '50 Breast': {'BB': 36.89, 'A': 35.09, 'AA': 33.29, 'AAA': 31.89, 'AAAA': 30.89},
+    '100 Breast': {'BB': 80.49, 'A': 76.59, 'AA': 72.49, 'AAA': 69.49, 'AAAA': 67.29},
+    '200 Breast': {'BB': 175.99, 'A': 167.49, 'AA': 158.49, 'AAA': 151.89, 'AAAA': 147.09},
+    '50 Fly': {'BB': 32.39, 'A': 30.79, 'AA': 29.19, 'AAA': 27.99, 'AAAA': 27.09},
+    '100 Fly': {'BB': 72.09, 'A': 68.59, 'AA': 64.99, 'AAA': 62.19, 'AAAA': 60.29},
+    '200 Fly': {'BB': 160.99, 'A': 153.19, 'AA': 145.19, 'AAA': 139.09, 'AAAA': 134.79},
+    '200 IM': {'BB': 161.99, 'A': 154.19, 'AA': 146.19, 'AAA': 140.09, 'AAAA': 135.79},
+    '400 IM': {'BB': 349.99, 'A': 333.09, 'AA': 315.49, 'AAA': 302.39, 'AAAA': 293.09}
+}
+
+# Motivational Time Standards for 13-year-old boys (SCM)
+STANDARDS_SCM = {
+    '50 Free': {'BB': 28.39, 'A': 27.09, 'AA': 25.59, 'AAA': 24.59, 'AAAA': 23.79},
+    '100 Free': {'BB': 61.49, 'A': 58.59, 'AA': 55.49, 'AAA': 53.09, 'AAAA': 51.49},
+    '200 Free': {'BB': 134.99, 'A': 128.49, 'AA': 121.69, 'AAA': 116.59, 'AAAA': 112.99},
+    '400 Free': {'BB': 291.99, 'A': 277.99, 'AA': 263.29, 'AAA': 252.29, 'AAAA': 244.59},
+    '800 Free': {'BB': 603.99, 'A': 574.99, 'AA': 544.99, 'AAA': 522.09, 'AAAA': 506.49},
+    '1500 Free': {'BB': 1149.99, 'A': 1094.99, 'AA': 1037.99, 'AAA': 994.99, 'AAAA': 965.49},
+    '50 Back': {'BB': 32.39, 'A': 30.79, 'AA': 29.19, 'AAA': 27.99, 'AAAA': 27.09},
+    '100 Back': {'BB': 69.49, 'A': 66.19, 'AA': 62.69, 'AAA': 60.09, 'AAAA': 58.19},
+    '200 Back': {'BB': 151.99, 'A': 144.79, 'AA': 137.09, 'AAA': 131.39, 'AAAA': 127.29},
+    '50 Breast': {'BB': 35.89, 'A': 34.19, 'AA': 32.39, 'AAA': 31.09, 'AAAA': 30.09},
+    '100 Breast': {'BB': 78.49, 'A': 74.69, 'AA': 70.69, 'AAA': 67.79, 'AAAA': 65.69},
+    '200 Breast': {'BB': 171.99, 'A': 163.69, 'AA': 154.89, 'AAA': 148.39, 'AAAA': 143.69},
+    '50 Fly': {'BB': 31.49, 'A': 29.99, 'AA': 28.39, 'AAA': 27.29, 'AAAA': 26.39},
+    '100 Fly': {'BB': 70.09, 'A': 66.79, 'AA': 63.29, 'AAA': 60.59, 'AAAA': 58.79},
+    '200 Fly': {'BB': 156.99, 'A': 149.49, 'AA': 141.69, 'AAA': 135.79, 'AAAA': 131.59},
+    '100 IM': {'BB': 71.99, 'A': 68.59, 'AA': 64.99, 'AAA': 62.29, 'AAAA': 60.39},
+    '200 IM': {'BB': 157.99, 'A': 150.49, 'AA': 142.59, 'AAA': 136.69, 'AAAA': 132.49},
+    '400 IM': {'BB': 341.99, 'A': 325.49, 'AA': 308.29, 'AAA': 295.49, 'AAAA': 286.49}
+}
+
+def get_standards_for_course(course):
+    """Get the appropriate standards based on course"""
+    if course == 'LCM':
+        return STANDARDS_LCM
+    elif course == 'SCM':
+        return STANDARDS_SCM
+    else:  # Default to SCY
+        return STANDARDS_SCY
 
 HTML_TEMPLATE = """
 <!DOCTYPE html>
@@ -175,6 +229,15 @@ HTML_TEMPLATE = """
             font-size: 14px;
             color: #856404;
         }
+        .course-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            margin-left: 8px;
+        }
     </style>
 </head>
 <body>
@@ -186,13 +249,28 @@ HTML_TEMPLATE = """
         
         <form id="timeForm">
             <div class="form-group">
+                <label for="course">Course</label>
+                <select id="course" name="course" required>
+                    <option value="">Select Course</option>
+                    <option value="SCY" selected>SCY (Short Course Yards)</option>
+                    <option value="SCM">SCM (Short Course Meters)</option>
+                    <option value="LCM">LCM (Long Course Meters)</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
                 <label for="event">Event</label>
                 <select id="event" name="event" required>
                     <option value="">Select Event</option>
                     <option value="50 Free">50 Free</option>
                     <option value="100 Free">100 Free</option>
                     <option value="200 Free">200 Free</option>
+                    <option value="400 Free">400 Free</option>
                     <option value="500 Free">500 Free</option>
+                    <option value="800 Free">800 Free</option>
+                    <option value="1000 Free">1000 Free</option>
+                    <option value="1500 Free">1500 Free</option>
+                    <option value="1650 Free">1650 Free</option>
                     <option value="50 Back">50 Back</option>
                     <option value="100 Back">100 Back</option>
                     <option value="200 Back">200 Back</option>
@@ -242,10 +320,8 @@ HTML_TEMPLATE = """
         const timeDisplay = document.getElementById('timeDisplay');
         const dateInput = document.getElementById('date');
         
-        // Set default date to today
         dateInput.valueAsDate = new Date();
         
-        // Update time display
         function updateTimeDisplay() {
             const min = parseInt(minutesInput.value) || 0;
             const sec = parseFloat(secondsInput.value) || 0;
@@ -259,14 +335,12 @@ HTML_TEMPLATE = """
         minutesInput.addEventListener('input', updateTimeDisplay);
         secondsInput.addEventListener('input', updateTimeDisplay);
         
-        // Convert time to seconds
         function timeToSeconds() {
             const min = parseInt(minutesInput.value) || 0;
             const sec = parseFloat(secondsInput.value) || 0;
             return min * 60 + sec;
         }
         
-        // Show message
         function showMessage(text, type) {
             const messageDiv = document.getElementById('message');
             messageDiv.className = `message ${type}`;
@@ -277,7 +351,6 @@ HTML_TEMPLATE = """
             }, 3000);
         }
         
-        // Load and display times
         async function loadTimes() {
             try {
                 const response = await fetch('/api/times');
@@ -288,7 +361,6 @@ HTML_TEMPLATE = """
             }
         }
         
-        // Display times
         function displayTimes(times) {
             const listDiv = document.getElementById('timesList');
             if (times.length === 0) {
@@ -298,6 +370,7 @@ HTML_TEMPLATE = """
             
             listDiv.innerHTML = times.map(time => {
                 const timeStr = formatTime(time.time);
+                const course = time.course || 'SCY';
                 const standardInfo = time.next_standard ? 
                     `<div class="standard-info">Next: ${time.next_standard.level} (${formatTime(time.next_standard.time)}) - Drop ${time.next_standard.improvement_needed.toFixed(2)}s</div>` : 
                     '<div class="standard-info" style="background: #d4edda; color: #155724;">🏆 Top Standard!</div>';
@@ -305,30 +378,32 @@ HTML_TEMPLATE = """
                 return `
                     <div class="time-card">
                         <div class="time-card-info">
-                            <div class="time-card-event">${time.event}</div>
+                            <div class="time-card-event">
+                                ${time.event}
+                                <span class="course-badge">${course}</span>
+                            </div>
                             <div class="time-card-time">${timeStr}</div>
                             <div class="time-card-meta">${time.date}${time.meet ? ' - ' + time.meet : ''}</div>
                             ${standardInfo}
                         </div>
-                        <button class="delete-btn" onclick="deleteTime('${time.event}')">Delete</button>
+                        <button class="delete-btn" onclick="deleteTime('${time.event}', '${course}')">Delete</button>
                     </div>
                 `;
             }).join('');
         }
         
-        // Format time
         function formatTime(seconds) {
             const min = Math.floor(seconds / 60);
             const sec = (seconds % 60).toFixed(2);
             return min > 0 ? `${min}:${sec.padStart(5, '0')}` : sec;
         }
         
-        // Submit form
         document.getElementById('timeForm').addEventListener('submit', async (e) => {
             e.preventDefault();
             
             const data = {
                 event: document.getElementById('event').value,
+                course: document.getElementById('course').value,
                 time: timeToSeconds(),
                 date: document.getElementById('date').value,
                 meet: document.getElementById('meet').value
@@ -347,6 +422,7 @@ HTML_TEMPLATE = """
                     loadTimes();
                     document.getElementById('timeForm').reset();
                     dateInput.valueAsDate = new Date();
+                    document.getElementById('course').value = 'SCY';
                     updateTimeDisplay();
                 } else {
                     showMessage(result.error || 'Error saving time', 'error');
@@ -357,12 +433,11 @@ HTML_TEMPLATE = """
             }
         });
         
-        // Delete time
-        async function deleteTime(event) {
-            if (!confirm(`Delete best time for ${event}?`)) return;
+        async function deleteTime(event, course) {
+            if (!confirm(`Delete best time for ${event} (${course})?`)) return;
             
             try {
-                const response = await fetch(`/api/times/${encodeURIComponent(event)}`, {
+                const response = await fetch(`/api/times/${encodeURIComponent(event)}/${encodeURIComponent(course)}`, {
                     method: 'DELETE'
                 });
                 
@@ -379,7 +454,6 @@ HTML_TEMPLATE = """
             }
         }
         
-        // Load times on page load
         loadTimes();
     </script>
 </body>
@@ -415,12 +489,14 @@ def save_data(data):
         print(f"Error saving data: {e}")
         return False
 
-def get_next_standard(event, current_time):
+def get_next_standard(event, current_time, course='SCY'):
     """Find the next motivational time standard"""
-    if event not in STANDARDS:
+    standards_dict = get_standards_for_course(course)
+    
+    if event not in standards_dict:
         return None
     
-    standards = STANDARDS[event]
+    standards = standards_dict[event]
     for level in ['BB', 'A', 'AA', 'AAA', 'AAAA']:
         if current_time > standards[level]:
             return {
@@ -444,11 +520,13 @@ def get_times():
     return jsonify(data)
 
 @app.route('/api/times', methods=['POST'])
+@app.route('/api/times', methods=['POST'])
 def add_time():
     """Add or update a time"""
     try:
         new_time = request.json
         event = new_time['event']
+        course = new_time.get('course', 'SCY')
         time_seconds = float(new_time['time'])
         
         if time_seconds <= 0:
@@ -458,29 +536,29 @@ def add_time():
         if data is None:
             return jsonify({'error': 'Failed to load data'}), 500
         
-        # Find if this event already exists
+        # Find if this event/course combo already exists
         existing_idx = None
         for idx, t in enumerate(data['times']):
-            if t['event'] == event:
+            if t['event'] == event and t.get('course', 'SCY') == course:
                 existing_idx = idx
                 break
         
         # Create time entry
         time_entry = {
             'event': event,
+            'course': course,
             'time': time_seconds,
             'date': new_time['date'],
             'meet': new_time.get('meet', '')
         }
         
         # Add next standard info
-        next_std = get_next_standard(event, time_seconds)
+        next_std = get_next_standard(event, time_seconds, course)
         if next_std:
             time_entry['next_standard'] = next_std
         
         # Update or add
         if existing_idx is not None:
-            # Only update if new time is faster
             if time_seconds < data['times'][existing_idx]['time']:
                 data['times'][existing_idx] = time_entry
             else:
@@ -488,8 +566,8 @@ def add_time():
         else:
             data['times'].append(time_entry)
         
-        # Sort by event name
-        data['times'].sort(key=lambda x: x['event'])
+        # Sort by event name then course
+        data['times'].sort(key=lambda x: (x['event'], x.get('course', 'SCY')))
         
         if not save_data(data):
             return jsonify({'error': 'Failed to save data'}), 500
@@ -503,8 +581,8 @@ def add_time():
     except Exception as e:
         return jsonify({'error': str(e)}), 500
 
-@app.route('/api/times/<event>', methods=['DELETE'])
-def delete_time(event):
+@app.route('/api/times/<event>/<course>', methods=['DELETE'])
+def delete_time(event, course):
     """Delete a time"""
     try:
         data = load_data()
@@ -512,7 +590,8 @@ def delete_time(event):
             return jsonify({'error': 'Failed to load data'}), 500
         
         original_count = len(data['times'])
-        data['times'] = [t for t in data['times'] if t['event'] != event]
+        data['times'] = [t for t in data['times'] 
+                        if not (t['event'] == event and t.get('course', 'SCY') == course)]
         
         if len(data['times']) == original_count:
             return jsonify({'error': 'Event not found'}), 404
@@ -538,7 +617,6 @@ def main():
     print("Press Ctrl+C to stop")
     print("="*50)
     
-    # Run the Flask app
     app.run(host='0.0.0.0', port=5000, debug=False)
 
 if __name__ == '__main__':
